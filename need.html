@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Request blood | BloodConnect</title>
+<meta name="description" content="BloodConnect connects people who need blood with matching nearby donors, faster.">
+<meta name="theme-color" content="#0a0912">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&family=Unbounded:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="need">
+<main class="page wrap">
+  <div class="head"><h1>Request blood</h1><p>Tell us what is needed. We search registered donors as you type.</p></div>
+  <div class="grid2">
+    <form class="card form" id="needForm" novalidate>
+      <div class="field"><span class="lbl">Blood group needed</span><div class="pills" id="gPills" role="radiogroup"></div><small class="err" data-for="group"></small></div>
+      <div class="row2">
+        <div class="field"><label for="city">City</label><select class="in" id="city" name="city"></select></div>
+        <div class="field"><span class="lbl">Units required</span><div class="stepper"><button type="button" id="minus" aria-label="Fewer units">−</button><input name="units" type="number" value="1" min="1" max="10" aria-label="Units"><button type="button" id="plus" aria-label="More units">+</button></div></div>
+      </div>
+      <div class="field"><label for="hospital">Hospital</label><input class="in" id="hospital" name="hospital" placeholder="e.g. City General Hospital" autocomplete="off"><small class="err" data-for="hospital"></small></div>
+      <div class="row2">
+        <div class="field"><label for="patient">Patient name (optional)</label><input class="in" id="patient" name="patient" autocomplete="off"></div>
+        <div class="field"><label for="contact">Contact number</label><input class="in" id="contact" name="contact" inputmode="tel" placeholder="10-digit mobile" autocomplete="tel"><small class="err" data-for="contact"></small></div>
+      </div>
+      <div class="field"><span class="lbl">Urgency</span>
+        <div class="seg"><label><input type="radio" name="urgency" value="normal" checked><span>Normal</span></label><label><input type="radio" name="urgency" value="urgent"><span>Urgent</span></label><label><input type="radio" name="urgency" value="critical"><span>Critical</span></label></div></div>
+      <button class="btn btn-primary btn-lg" type="submit">Find matching donors</button>
+    </form>
+    <aside class="card side" aria-live="polite">
+      <div class="radar"><i></i><i></i><i></i><div class="core"><div><b id="rc">0</b><br><span id="rcTxt">pick a blood group</span></div></div></div>
+      <h3 id="giveLbl">Compatible donor groups</h3><p>Donors with these groups can help, if they are nearby, available and eligible.</p>
+      <div class="tags" id="giveTags"></div>
+    </aside>
+  </div>
+</main>
+<script src="js/data.js"></script>
+<script src="js/storage.js"></script>
+<script src="js/match.js"></script>
+<script src="js/app.js"></script>
+<script src="js/ai.js"></script>
+<script src="js/pages.js"></script>
+</body>
+</html>

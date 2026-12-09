@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Matching donors | BloodConnect</title>
+<meta name="description" content="BloodConnect connects people who need blood with matching nearby donors, faster.">
+<meta name="theme-color" content="#0a0912">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&family=Unbounded:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="match">
+<main class="page wrap">
+  <div class="head" id="mHead"><span id="urgTag"></span><h1 id="mTitle" style="margin-top:10px"></h1><p id="mSub"></p></div>
+  <div class="banner" id="sentBar" hidden><span class="grow" id="sentTxt"></span><a class="btn btn-primary btn-sm" id="sentLink" href="status.html">Track status</a></div>
+  <div class="bar">
+    <div class="ctl">
+      <label class="sw"><span><b>Include compatible groups</b></span><input type="checkbox" id="optCompat"><i></i></label>
+      <select class="in" id="optSort" aria-label="Sort donors"><option value="best">Best match</option><option value="near">Nearest first</option></select>
+    </div>
+    <div class="ctl"><button class="btn btn-primary btn-sm" id="sendAll" hidden></button><a class="btn btn-ghost btn-sm" href="need.html">Change search</a></div>
+  </div>
+  <div id="results" aria-live="polite"></div>
+</main>
+<script src="js/data.js"></script>
+<script src="js/storage.js"></script>
+<script src="js/match.js"></script>
+<script src="js/app.js"></script>
+<script src="js/ai.js"></script>
+<script src="js/pages.js"></script>
+</body>
+</html>

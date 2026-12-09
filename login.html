@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Log in | BloodConnect</title>
+<meta name="description" content="BloodConnect connects people who need blood with matching nearby donors, faster.">
+<meta name="theme-color" content="#0a0912">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&family=Unbounded:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="login">
+<main class="page wrap">
+  <div class="auth">
+    <div class="auth-l"><div class="drops" aria-hidden="true">
+      <i style="--s:22px;--x:12%;--t:9s;--dl:0s"></i><i style="--s:14px;--x:30%;--t:12s;--dl:-4s"></i><i style="--s:30px;--x:52%;--t:10s;--dl:-2s"></i><i style="--s:16px;--x:70%;--t:13s;--dl:-7s"></i><i style="--s:24px;--x:86%;--t:11s;--dl:-5s"></i><i style="--s:12px;--x:42%;--t:14s;--dl:-9s"></i></div>
+      <h2 style="position:relative">Every request reaches the right donors first.</h2><p style="position:relative;max-width:380px">Manage your requests and your donor profile in one place.</p></div>
+    <div class="auth-r">
+      <h1 id="authTitle" style="font-size:1.7rem;margin-bottom:8px">Welcome back</h1><p id="authSub" style="margin-bottom:24px"></p>
+      <div class="tabs" role="tablist"><button type="button" data-t="login" class="on">Log in</button><button type="button" data-t="signup">Sign up</button></div>
+      <form class="form" id="loginForm" novalidate>
+        <div class="field"><label for="le">Email</label><input class="in" id="le" name="email" type="email" autocomplete="email"></div>
+        <div class="field"><label for="lp">Password</label><div class="pw"><input class="in" id="lp" name="password" type="password" autocomplete="current-password"><button type="button">Show</button></div></div>
+        <small class="err" data-for="form"></small>
+        <button class="btn btn-primary btn-lg" type="submit">Log in</button>
+        <button class="btn btn-ghost" type="button" id="demoBtn">Use demo account</button>
+      </form>
+      <form class="form" id="signupForm" novalidate hidden>
+        <div class="field"><label for="sn">Full name</label><input class="in" id="sn" name="name" autocomplete="name"></div>
+        <div class="row2"><div class="field"><label for="se">Email</label><input class="in" id="se" name="email" type="email" autocomplete="email"></div>
+        <div class="field"><label for="sp">Mobile</label><input class="in" id="sp" name="phone" inputmode="tel" autocomplete="tel"></div></div>
+        <div class="field"><label for="sw">Password</label><div class="pw"><input class="in" id="sw" name="password" type="password" autocomplete="new-password" placeholder="At least 6 characters"><button type="button">Show</button></div></div>
+        <small class="err" data-for="form"></small>
+        <button class="btn btn-primary btn-lg" type="submit">Create account</button>
+      </form>
+      <p style="margin-top:18px;font-size:12.5px">Prototype only: accounts are stored in this browser and are not secure.</p>
+    </div>
+  </div>
+</main>
+<script src="js/data.js"></script>
+<script src="js/storage.js"></script>
+<script src="js/match.js"></script>
+<script src="js/app.js"></script>
+<script src="js/ai.js"></script>
+<script src="js/pages.js"></script>
+</body>
+</html>

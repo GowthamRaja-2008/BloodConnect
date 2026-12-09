@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Become a donor | BloodConnect</title>
+<meta name="description" content="BloodConnect connects people who need blood with matching nearby donors, faster.">
+<meta name="theme-color" content="#0a0912">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&family=Unbounded:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="donate">
+<main class="page wrap">
+  <div class="head"><h1 id="donateTitle">Become a donor</h1><p>Register once. You choose when you are available, and your number is shared only after you accept a request.</p></div>
+  <div class="banner" id="loginNote" hidden><span class="grow">Log in to edit your donor profile later.</span><a class="btn btn-ghost btn-sm" href="login.html?next=donate.html">Log in</a></div>
+  <div class="grid2">
+    <form class="card form" id="donateForm" novalidate>
+      <div class="field"><label for="name">Full name</label><input class="in" id="name" name="name" autocomplete="name"><small class="err" data-for="name"></small></div>
+      <div class="field"><span class="lbl">Blood group</span><div class="pills" id="gPills" role="radiogroup"></div><small class="err" data-for="group"></small></div>
+      <div class="row2">
+        <div class="field"><label for="city">City</label><select class="in" id="city" name="city"></select></div>
+        <div class="field"><label for="area">Area (optional)</label><input class="in" id="area" name="area" placeholder="e.g. RS Puram" autocomplete="off"></div>
+      </div>
+      <div class="row2">
+        <div class="field"><label for="phone">Mobile number</label><input class="in" id="phone" name="phone" inputmode="tel" placeholder="10-digit mobile" autocomplete="tel"><small class="err" data-for="phone"></small></div>
+        <div class="field"><label for="last">Last donation (optional)</label><input class="in" type="date" id="last" name="last"></div>
+      </div>
+      <label class="sw"><span><b>Available to donate</b><small>Only available donors receive requests</small></span><input type="checkbox" name="available" checked><i></i></label>
+      <div><label class="check"><input type="checkbox" name="consent"><span>I agree to be contacted when my blood group is needed nearby.</span></label><small class="err" data-for="consent"></small></div>
+      <button class="btn btn-primary btn-lg" id="submitBtn" type="submit">Register as donor</button>
+    </form>
+    <aside class="side"><p class="lbl" style="margin-bottom:12px">Live preview of your donor card</p><div id="prev"></div>
+      <p style="margin-top:16px;font-size:14px">Donors who gave blood in the last 3 months are shown as “Donated recently” and skipped by matching.</p></aside>
+  </div>
+</main>
+<script src="js/data.js"></script>
+<script src="js/storage.js"></script>
+<script src="js/match.js"></script>
+<script src="js/app.js"></script>
+<script src="js/ai.js"></script>
+<script src="js/pages.js"></script>
+</body>
+</html>
